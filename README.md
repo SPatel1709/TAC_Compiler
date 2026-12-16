@@ -1,7 +1,6 @@
 # TinyC Compiler (TAC_Compiler)
 
-## A minimal C compiler with limited syntax support, built as a coursework project.
-## The compiler uses lexical and syntax analysis tools to generate intermediate representations.
+## A minimal C compiler with limited syntax support, built as a coursework project.The compiler uses lexical and syntax analysis tools to generate intermediate representations.
 
 ### Requirements
 #### Linux (Ubuntu/Debian-based)
